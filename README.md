@@ -1,9 +1,23 @@
-# Heart Disease Prediction Using Deep Learning
+# Heart Disease Prediction: External Validation Across Hospitals
 
-Code for the paper: "Advanced Deep Learning Approach for Predicting Heart Disease Through Comprehensive Analysis of Clinical Features and Data Science Techniques"
+Code for an ongoing study on how well heart disease prediction models generalize to an unseen hospital.
 
-M. A. M. Alanazi, International Journal of Science and Research (IJSR), vol. 14, no. 12, pp. 588–597, Dec. 2025.
+Data: UCI Heart Disease dataset (Cleveland, Hungarian, Switzerland, VA Long Beach; 920 patients), downloaded automatically by the notebook.
+https://archive.ics.uci.edu/dataset/45/heart+disease
 
-DOI: https://doi.org/10.21275/SR251205033525
+## Notebook
+`Heart_Disease_Prediction_v3.ipynb` (open in Google Colab and run all cells).
 
-If you use this code, please cite the paper above.
+It includes:
+- Missing-value indicators and leakage-free preprocessing
+- Hyperparameter tuning (cross-validation on the training set only)
+- Bootstrap 95% confidence intervals
+- Leave-One-Source-Out external validation
+- Per-hospital recalibration
+- Calibration analysis and permutation feature importance
+
+## Status
+Manuscript in preparation. Random seed: 42.
+
+## License
+MIT
